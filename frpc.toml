@@ -1,0 +1,17 @@
+# FRP Client Configuration untuk Galaxy Data Web
+# Jalankan di VPS app (tempat Docker berjalan)
+# Docs: https://github.com/fatedier/frp
+
+serverAddr = "172.232.228.53"   # IP public VPS
+serverPort = 7000               # Port frps di public VPS
+
+# Autentikasi (harus sama dengan frps.toml di public VPS)
+#auth.method = "token"
+#auth.token  = "GANTI_DENGAN_TOKEN_RAHASIA"
+
+[[proxies]]
+name       = "galaxidata-web"
+type       = "tcp"
+localIP    = "127.0.0.1"
+localPort  = 8085              # Port Docker galaxy-data-web
+remotePort = 18085             # Port yang dibuka di public VPS

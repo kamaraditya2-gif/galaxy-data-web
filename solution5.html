@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Infrastructure</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="./css/style2.css">
+    <style>
+        .solution-container {
+            width: 80%;
+            margin: 50px auto;
+            background-color: white;
+            padding: 20px;
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            font-size: 36px;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            font-size: 24px;
+            color: #333;
+            margin-top: 30px;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.6;
+            color: #555;
+            margin-bottom: 20px;
+        }
+
+        ul {
+            list-style-type: disc;
+            margin-left: 20px;
+            font-size: 16px;
+            color: #555;
+        }
+
+        ul li {
+            margin-bottom: 10px;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+            background-color: #e0f0ff;
+        }
+
+        .logo-container img {
+            height: 40px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: black;
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+        }
+
+        .hamburger span {
+            width: 25px;
+            height: 3px;
+            background-color: black;
+            margin: 3px 0;
+            transition: all 0.3s ease;
+        }
+
+        .search-container {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .search-box {
+            padding: 5px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .search-button {
+            padding: 5px 10px;
+            border: none;
+            background-color: #007BFF;
+            color: white;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 60px;
+                right: 10px;
+                background-color: white;
+                box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+                width: 200px;
+                padding: 10px;
+                z-index: 1000;
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .search-container {
+                display: none;
+            }
+        }
+
+        footer {
+            color: white;
+            font-weight: normal;
+            font-size: 12px;
+            margin-top: 10%;
+        }
+
+        footer p {
+            color: white;
+            font-weight: normal;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <a href="./index.html">
+                <img src="./images/logo.png" alt="Logo PT Galaxi Data Indonesia">
+            </a>
+        </div>
+
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./gallery.html">Gallery</a></li>
+                <li><a href="./certification.html">Certification</a></li>
+                <li><a href="./contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+
+        <div class="search-container">
+            <form action="#" method="GET">
+                <input type="text" placeholder="Search..." name="search" class="search-box">
+                <button type="submit" class="search-button">🔍</button>
+            </form>
+        </div>
+
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <div class="solution-container">
+        <h1>Data Infrastructure</h1>
+        <p>A solid data infrastructure is vital for supporting analytics, operations, and innovation. Our solutions cover the design, management, and maintenance of effective data infrastructure.</p>
+
+        <h2>Flexible Network Design</h2>
+        <p>We construct reliable network architectures, ensuring fast and stable data transfer to support your daily operations and business growth.</p>
+        <p>Our solutions help integrate various data sources, allowing for easier access and analysis of information across your organization.</p>
+
+        <h2>Future-Ready Scalability</h2>
+        <p>With advanced monitoring systems, we ensure your infrastructure operates at peak performance at all times. Our team is ready to address any issues swiftly.</p>
+        <p>We design infrastructures that can be easily expanded to meet the growing demands of your business, ensuring your investment remains relevant over time.</p>
+        
+    </div>
+
+    <footer>
+        <p>Copyright &copy; 2014 PT Galaxi Data Indonesia. All rights reserved.</p>
+    </footer>
+
+    <script>
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
